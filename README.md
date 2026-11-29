@@ -308,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/gajendra03395/leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/gajendra03395/leetcode/tree/master/0052-n-queens-ii) |
 | [0257-binary-tree-paths](https://github.com/gajendra03395/leetcode/tree/master/0257-binary-tree-paths) |
 ## Stack
 |  |
@@ -412,4 +413,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/gajendra03395/leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/gajendra03395/leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
